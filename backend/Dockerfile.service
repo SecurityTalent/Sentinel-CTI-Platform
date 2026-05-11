@@ -1,0 +1,12 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+COPY backend/package.json /app/backend/package.json
+WORKDIR /app/backend
+RUN npm install
+
+WORKDIR /app
+COPY . /app
+
+CMD ["node", "backend/api-gateway/app/main.js"]

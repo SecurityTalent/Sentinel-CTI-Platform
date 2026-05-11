@@ -1,0 +1,23 @@
+{
+  "name": "sentinel-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start:api": "node api-gateway/app/main.js",
+    "start:ingestion": "node ingestion-service/app/main.js",
+    "start:telegram": "node telegram-collector/app/main.js",
+    "start:parser": "node parser-service/app/main.js",
+    "start:ai": "node ai-analysis-service/app/main.js",
+    "start:correlation": "node correlation-engine/app/main.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "openai": "^5.12.2",
+    "uuid": "^11.1.0"
+  }
+}
